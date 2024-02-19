@@ -29,7 +29,7 @@ export function RegisterSuccessDialog({ isLoad }: { isLoad: boolean }) {
         type="submit"
         isLoading={isLoad}
         className="mt-6 w-full rounded-smi bg-gray-900 px-36 py-6 text-white h-10 text-lg font-body-2-body-2 font-thin hover:bg-black mx-auto "
-        // onClick={onOpen}
+        onClick={onOpen}
       >
         Confirm
       </Button>
